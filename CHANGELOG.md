@@ -6,6 +6,8 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.4.2] - 2027-01-02
+
 ### Added
 
 - `NeighbourMask`: the eight-neighbour state of a tile for autotiling, a `u8` with one bit per
@@ -17,6 +19,7 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 ### Changed
 
 - The crate declares its minimum Rust version: `rust-version = "1.85"`, which `rand` 0.10 needs.
+- Update locked dependencies (`cargo update`).
 
 ## [0.4.1] - 2026-10-28
 
@@ -119,7 +122,8 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 - `Vec2` and `Rect` aliases over `vek` types.
 - Optional `rand` and `serde` features, both on by default.
 
-[Unreleased]: https://github.com/Tairesh/roguemetry/compare/v0.4.1...HEAD
+[Unreleased]: https://github.com/Tairesh/roguemetry/compare/v0.4.2...HEAD
+[0.4.2]: https://github.com/Tairesh/roguemetry/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/Tairesh/roguemetry/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/Tairesh/roguemetry/compare/v0.3.1...v0.4.0
 [0.3.1]: https://github.com/Tairesh/roguemetry/compare/v0.3.0...v0.3.1
