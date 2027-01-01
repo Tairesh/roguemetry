@@ -130,7 +130,7 @@ impl Direction {
     }
 
     /// Position in [`DIR8`]; `None` for `Here`.
-    const fn dir8_index(self) -> Option<usize> {
+    pub(crate) const fn dir8_index(self) -> Option<usize> {
         match self {
             Direction::Here => None,
             Direction::North => Some(0),

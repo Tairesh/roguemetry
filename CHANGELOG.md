@@ -6,6 +6,18 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- `NeighbourMask`: the eight-neighbour state of a tile for autotiling, a `u8` with one bit per
+  `DIR8` direction (North is the high bit). `EMPTY`/`ALL`, `from_bits`/`bits` and `u8` conversions,
+  `from_fn`, `FromIterator<Direction>`, `insert`/`remove`/`with`/`without`/`contains`, `|` and `&`,
+  `collapsed()` for the 47 blob masks, `Display`/`FromStr` as eight `0`/`1` characters
+  (`NeighbourMaskParseError`), serde as a bare number.
+
+### Changed
+
+- The crate declares its minimum Rust version: `rust-version = "1.85"`, which `rand` 0.10 needs.
+
 ## [0.4.1] - 2026-10-28
 
 ### Changed

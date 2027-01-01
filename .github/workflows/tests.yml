@@ -70,3 +70,18 @@ jobs:
 
       - name: "Run tests"
         run: cargo test --no-default-features
+
+  msrv:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Checkout code"
+        uses: actions/checkout@v7
+
+      # Keep in step with `rust-version` in Cargo.toml.
+      - name: "Install Rust toolchain"
+        uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: "1.85"
+
+      - name: "Check the library"
+        run: cargo check --locked
